@@ -1,0 +1,1302 @@
+{
+  "web-mirror-68669ba3be97-a9d95ee7440f": [
+    {
+      "id": "genesis",
+      "name": "Genesis",
+      "status": "working inventory",
+      "verses": 1533,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "exodus",
+      "name": "Exodus",
+      "status": "working inventory",
+      "verses": 1213,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "leviticus",
+      "name": "Leviticus",
+      "status": "working inventory",
+      "verses": 859,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "numbers",
+      "name": "Numbers",
+      "status": "working inventory",
+      "verses": 1288,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "deuteronomy",
+      "name": "Deuteronomy",
+      "status": "working inventory",
+      "verses": 959,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "joshua",
+      "name": "Joshua",
+      "status": "working inventory",
+      "verses": 658,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "judges",
+      "name": "Judges",
+      "status": "working inventory",
+      "verses": 618,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "ruth",
+      "name": "Ruth",
+      "status": "working inventory",
+      "verses": 85,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "1-samuel",
+      "name": "1 Samuel",
+      "status": "working inventory",
+      "verses": 810,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "2-samuel",
+      "name": "2 Samuel",
+      "status": "working inventory",
+      "verses": 695,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "1-kings",
+      "name": "1 Kings",
+      "status": "working inventory",
+      "verses": 816,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "2-kings",
+      "name": "2 Kings",
+      "status": "working inventory",
+      "verses": 719,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "1-chronicles",
+      "name": "1 Chronicles",
+      "status": "working inventory",
+      "verses": 942,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "2-chronicles",
+      "name": "2 Chronicles",
+      "status": "working inventory",
+      "verses": 822,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "ezra",
+      "name": "Ezra",
+      "status": "working inventory",
+      "verses": 280,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "nehemiah",
+      "name": "Nehemiah",
+      "status": "working inventory",
+      "verses": 406,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "esther",
+      "name": "Esther",
+      "status": "working inventory",
+      "verses": 167,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "job",
+      "name": "Job",
+      "status": "working inventory",
+      "verses": 1070,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "psalms",
+      "name": "Psalms",
+      "status": "working inventory",
+      "verses": 2461,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "proverbs",
+      "name": "Proverbs",
+      "status": "working inventory",
+      "verses": 915,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "ecclesiastes",
+      "name": "Ecclesiastes",
+      "status": "working inventory",
+      "verses": 222,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "song-of-songs",
+      "name": "Song of Songs",
+      "status": "working inventory",
+      "verses": 117,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "isaiah",
+      "name": "Isaiah",
+      "status": "working inventory",
+      "verses": 1292,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "jeremiah",
+      "name": "Jeremiah",
+      "status": "working inventory",
+      "verses": 1364,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "lamentations",
+      "name": "Lamentations",
+      "status": "working inventory",
+      "verses": 154,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "ezekiel",
+      "name": "Ezekiel",
+      "status": "working inventory",
+      "verses": 1273,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "status": "working inventory",
+      "verses": 357,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "hosea",
+      "name": "Hosea",
+      "status": "working inventory",
+      "verses": 197,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "joel",
+      "name": "Joel",
+      "status": "working inventory",
+      "verses": 73,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "amos",
+      "name": "Amos",
+      "status": "working inventory",
+      "verses": 146,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "obadiah",
+      "name": "Obadiah",
+      "status": "working inventory",
+      "verses": 21,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "jonah",
+      "name": "Jonah",
+      "status": "working inventory",
+      "verses": 48,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "micah",
+      "name": "Micah",
+      "status": "working inventory",
+      "verses": 105,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "nahum",
+      "name": "Nahum",
+      "status": "working inventory",
+      "verses": 47,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "habakkuk",
+      "name": "Habakkuk",
+      "status": "working inventory",
+      "verses": 56,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "zephaniah",
+      "name": "Zephaniah",
+      "status": "working inventory",
+      "verses": 53,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "haggai",
+      "name": "Haggai",
+      "status": "working inventory",
+      "verses": 38,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "zechariah",
+      "name": "Zechariah",
+      "status": "working inventory",
+      "verses": 211,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "malachi",
+      "name": "Malachi",
+      "status": "working inventory",
+      "verses": 55,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "matthew",
+      "name": "Matthew",
+      "status": "working inventory",
+      "verses": 1071,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "mark",
+      "name": "Mark",
+      "status": "working inventory",
+      "verses": 678,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "luke",
+      "name": "Luke",
+      "status": "working inventory",
+      "verses": 1151,
+      "blank_verses": 1,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "john",
+      "name": "John",
+      "status": "working inventory",
+      "verses": 879,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "acts",
+      "name": "Acts",
+      "status": "working inventory",
+      "verses": 1007,
+      "blank_verses": 3,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "romans",
+      "name": "Romans",
+      "status": "working inventory",
+      "verses": 434,
+      "blank_verses": 1,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "1-corinthians",
+      "name": "1 Corinthians",
+      "status": "working inventory",
+      "verses": 437,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "2-corinthians",
+      "name": "2 Corinthians",
+      "status": "working inventory",
+      "verses": 257,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "galatians",
+      "name": "Galatians",
+      "status": "working inventory",
+      "verses": 149,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "ephesians",
+      "name": "Ephesians",
+      "status": "working inventory",
+      "verses": 155,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "philippians",
+      "name": "Philippians",
+      "status": "working inventory",
+      "verses": 104,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "colossians",
+      "name": "Colossians",
+      "status": "working inventory",
+      "verses": 95,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "1-thessalonians",
+      "name": "1 Thessalonians",
+      "status": "working inventory",
+      "verses": 89,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "2-thessalonians",
+      "name": "2 Thessalonians",
+      "status": "working inventory",
+      "verses": 47,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "1-timothy",
+      "name": "1 Timothy",
+      "status": "working inventory",
+      "verses": 113,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "2-timothy",
+      "name": "2 Timothy",
+      "status": "working inventory",
+      "verses": 83,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "titus",
+      "name": "Titus",
+      "status": "working inventory",
+      "verses": 46,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "philemon",
+      "name": "Philemon",
+      "status": "working inventory",
+      "verses": 25,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "hebrews",
+      "name": "Hebrews",
+      "status": "working inventory",
+      "verses": 303,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "james",
+      "name": "James",
+      "status": "working inventory",
+      "verses": 108,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "1-peter",
+      "name": "1 Peter",
+      "status": "working inventory",
+      "verses": 105,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "2-peter",
+      "name": "2 Peter",
+      "status": "working inventory",
+      "verses": 61,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "1-john",
+      "name": "1 John",
+      "status": "working inventory",
+      "verses": 105,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "2-john",
+      "name": "2 John",
+      "status": "working inventory",
+      "verses": 13,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "3-john",
+      "name": "3 John",
+      "status": "working inventory",
+      "verses": 14,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "jude",
+      "name": "Jude",
+      "status": "working inventory",
+      "verses": 25,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "revelation",
+      "name": "Revelation",
+      "status": "working inventory",
+      "verses": 404,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "enoch",
+      "name": "Enoch",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "jubilees",
+      "name": "Jubilees",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "1-meqabyan",
+      "name": "1 Meqabyan",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "2-meqabyan",
+      "name": "2 Meqabyan",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "3-meqabyan",
+      "name": "3 Meqabyan",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "tobit",
+      "name": "Tobit",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "judith",
+      "name": "Judith",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "wisdom",
+      "name": "Wisdom",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "sirach",
+      "name": "Sirach",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "baruch",
+      "name": "Baruch",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "4-baruch",
+      "name": "4 Baruch",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "sinodos",
+      "name": "Sinodos",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "book-of-the-covenant",
+      "name": "Book of the Covenant",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "ethiopic-clement",
+      "name": "Ethiopic Clement",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "ethiopic-didascalia",
+      "name": "Ethiopic Didascalia",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    }
+  ],
+  "am-search-fixture": [
+    {
+      "id": "genesis",
+      "name": "Genesis",
+      "status": "working inventory",
+      "verses": 1,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "exodus",
+      "name": "Exodus",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "leviticus",
+      "name": "Leviticus",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "numbers",
+      "name": "Numbers",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "deuteronomy",
+      "name": "Deuteronomy",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "joshua",
+      "name": "Joshua",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "judges",
+      "name": "Judges",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "ruth",
+      "name": "Ruth",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "1-samuel",
+      "name": "1 Samuel",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "2-samuel",
+      "name": "2 Samuel",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "1-kings",
+      "name": "1 Kings",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "2-kings",
+      "name": "2 Kings",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "1-chronicles",
+      "name": "1 Chronicles",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "2-chronicles",
+      "name": "2 Chronicles",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "ezra",
+      "name": "Ezra",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "nehemiah",
+      "name": "Nehemiah",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "esther",
+      "name": "Esther",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "job",
+      "name": "Job",
+      "status": "working inventory",
+      "verses": 1,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "psalms",
+      "name": "Psalms",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "proverbs",
+      "name": "Proverbs",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "ecclesiastes",
+      "name": "Ecclesiastes",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "song-of-songs",
+      "name": "Song of Songs",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "isaiah",
+      "name": "Isaiah",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "jeremiah",
+      "name": "Jeremiah",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "lamentations",
+      "name": "Lamentations",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "ezekiel",
+      "name": "Ezekiel",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "hosea",
+      "name": "Hosea",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "joel",
+      "name": "Joel",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "amos",
+      "name": "Amos",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "obadiah",
+      "name": "Obadiah",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "jonah",
+      "name": "Jonah",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "micah",
+      "name": "Micah",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "nahum",
+      "name": "Nahum",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "habakkuk",
+      "name": "Habakkuk",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "zephaniah",
+      "name": "Zephaniah",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "haggai",
+      "name": "Haggai",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "zechariah",
+      "name": "Zechariah",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "malachi",
+      "name": "Malachi",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "matthew",
+      "name": "Matthew",
+      "status": "working inventory",
+      "verses": 2,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "mark",
+      "name": "Mark",
+      "status": "working inventory",
+      "verses": 1,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "luke",
+      "name": "Luke",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "john",
+      "name": "John",
+      "status": "working inventory",
+      "verses": 4,
+      "blank_verses": 0,
+      "coverage": "present; completeness unverified"
+    },
+    {
+      "id": "acts",
+      "name": "Acts",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "romans",
+      "name": "Romans",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "1-corinthians",
+      "name": "1 Corinthians",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "2-corinthians",
+      "name": "2 Corinthians",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "galatians",
+      "name": "Galatians",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "ephesians",
+      "name": "Ephesians",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "philippians",
+      "name": "Philippians",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "colossians",
+      "name": "Colossians",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "1-thessalonians",
+      "name": "1 Thessalonians",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "2-thessalonians",
+      "name": "2 Thessalonians",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "1-timothy",
+      "name": "1 Timothy",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "2-timothy",
+      "name": "2 Timothy",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "titus",
+      "name": "Titus",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "philemon",
+      "name": "Philemon",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "hebrews",
+      "name": "Hebrews",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "james",
+      "name": "James",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "1-peter",
+      "name": "1 Peter",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "2-peter",
+      "name": "2 Peter",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "1-john",
+      "name": "1 John",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "2-john",
+      "name": "2 John",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "3-john",
+      "name": "3 John",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "jude",
+      "name": "Jude",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "revelation",
+      "name": "Revelation",
+      "status": "working inventory",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "enoch",
+      "name": "Enoch",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "jubilees",
+      "name": "Jubilees",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "1-meqabyan",
+      "name": "1 Meqabyan",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "2-meqabyan",
+      "name": "2 Meqabyan",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "3-meqabyan",
+      "name": "3 Meqabyan",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "tobit",
+      "name": "Tobit",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "judith",
+      "name": "Judith",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "wisdom",
+      "name": "Wisdom",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "sirach",
+      "name": "Sirach",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "baruch",
+      "name": "Baruch",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "4-baruch",
+      "name": "4 Baruch",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "sinodos",
+      "name": "Sinodos",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "book-of-the-covenant",
+      "name": "Book of the Covenant",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "ethiopic-clement",
+      "name": "Ethiopic Clement",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    },
+    {
+      "id": "ethiopic-didascalia",
+      "name": "Ethiopic Didascalia",
+      "status": "uncertain grouping/order",
+      "verses": 0,
+      "blank_verses": 0,
+      "coverage": "missing"
+    }
+  ]
+}

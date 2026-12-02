@@ -1,0 +1,464 @@
+[
+  {
+    "book": "Genesis",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/genesis.json",
+    "sha256": "0209391b0e9b411a93e902bf249b5d560bd122365f123b67e7248c507886f63b",
+    "verse_coordinates": 1533,
+    "text_segments": 1716
+  },
+  {
+    "book": "Exodus",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/exodus.json",
+    "sha256": "769be0aa95e970cf32293206993c4fe2c23eade5588345a9e0c459066b6b3f29",
+    "verse_coordinates": 1213,
+    "text_segments": 1264
+  },
+  {
+    "book": "Leviticus",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/leviticus.json",
+    "sha256": "252fd15e946e64e3086a85ac6a3a1aeb5527f8f4a5825bb170ab214cb34e47bd",
+    "verse_coordinates": 859,
+    "text_segments": 872
+  },
+  {
+    "book": "Numbers",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/numbers.json",
+    "sha256": "f394d1d2a17ed7898fb5350a76197e0e675d5e0d0b85ced010c23cc01e93e247",
+    "verse_coordinates": 1288,
+    "text_segments": 1434
+  },
+  {
+    "book": "Deuteronomy",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/deuteronomy.json",
+    "sha256": "bf321b1c3a05597b5f4426e072034676135b798ce8ffff8208619ecc3c78938f",
+    "verse_coordinates": 959,
+    "text_segments": 1163
+  },
+  {
+    "book": "Joshua",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/joshua.json",
+    "sha256": "223d034523eac1141a1113abdd8451f8e5c5ca97ca48ccbab038f76aec655671",
+    "verse_coordinates": 658,
+    "text_segments": 683
+  },
+  {
+    "book": "Judges",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/judges.json",
+    "sha256": "a51a5cec3d5b7c11879f116630ee42a99cb686857ada4a199fdfca9bb78595e5",
+    "verse_coordinates": 618,
+    "text_segments": 727
+  },
+  {
+    "book": "Ruth",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/ruth.json",
+    "sha256": "ebe83c20aeef198ca30ad133dc40add3f4ccfa25d614b9ad8a9295ecff69d4b0",
+    "verse_coordinates": 85,
+    "text_segments": 93
+  },
+  {
+    "book": "1 Samuel",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/1samuel.json",
+    "sha256": "e4161732669e303354f49abc71d9a73141ec4db5286c27d96d2329e7f8bf7c5c",
+    "verse_coordinates": 810,
+    "text_segments": 910
+  },
+  {
+    "book": "2 Samuel",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/2samuel.json",
+    "sha256": "5f9adbf215880cf5d20bb0150d4ffa33af1840c7d885e329a11496e9bda314ba",
+    "verse_coordinates": 695,
+    "text_segments": 849
+  },
+  {
+    "book": "1 Kings",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/1kings.json",
+    "sha256": "99900529bb180a4e87437c578d7eff83f22353d80ae42584cd328af26779e05a",
+    "verse_coordinates": 816,
+    "text_segments": 856
+  },
+  {
+    "book": "2 Kings",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/2kings.json",
+    "sha256": "1d731101550bef3ffb97da98259c7be71b1c9c4d23db34f7156803ac553c9d4e",
+    "verse_coordinates": 719,
+    "text_segments": 787
+  },
+  {
+    "book": "1 Chronicles",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/1chronicles.json",
+    "sha256": "dd77f63da0530e0482220be6e00d7f7f1e0fde6287114d3909a97e488f16cfa1",
+    "verse_coordinates": 942,
+    "text_segments": 985
+  },
+  {
+    "book": "2 Chronicles",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/2chronicles.json",
+    "sha256": "34096bb4723ae6b95084f33eb6b17417b836dc46966fdbbaff5727ad972d62e5",
+    "verse_coordinates": 822,
+    "text_segments": 838
+  },
+  {
+    "book": "Ezra",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/ezra.json",
+    "sha256": "3c5366f2e27a1d6077384ce8f85053af15c62bbd96cf145f6ef12c37bf75aba5",
+    "verse_coordinates": 280,
+    "text_segments": 295
+  },
+  {
+    "book": "Nehemiah",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/nehemiah.json",
+    "sha256": "348da12db8c48ca19dab2be0bd55228f7701a1cddd0fa465ff119ce07c4b687a",
+    "verse_coordinates": 406,
+    "text_segments": 422
+  },
+  {
+    "book": "Esther",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/esther.json",
+    "sha256": "270faae60fcf97c430570b7193f7ba33a3aad1c173845c9c718b5316256aae13",
+    "verse_coordinates": 167,
+    "text_segments": 172
+  },
+  {
+    "book": "Job",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/job.json",
+    "sha256": "21e92e5c31ce5656cc6a81a59009e9cd00b42c77ffdc3c9902ab979ccf1bdfb5",
+    "verse_coordinates": 1070,
+    "text_segments": 2305
+  },
+  {
+    "book": "Psalms",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/psalms.json",
+    "sha256": "82e4a66783670ec58469313f1ba4c30714462502de37d7d57c21e89f4c437526",
+    "verse_coordinates": 2461,
+    "text_segments": 5578
+  },
+  {
+    "book": "Proverbs",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/proverbs.json",
+    "sha256": "836501e5e362d18e62557e3129ae7f7e5989e23880e58a72be32062acc449dc7",
+    "verse_coordinates": 915,
+    "text_segments": 1947
+  },
+  {
+    "book": "Ecclesiastes",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/ecclesiastes.json",
+    "sha256": "39be49cadb02428a642c948c395a64d054fcd50ea3db13c733f17ce04ace6ef6",
+    "verse_coordinates": 222,
+    "text_segments": 297
+  },
+  {
+    "book": "Song of Songs",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/songofsolomon.json",
+    "sha256": "2a9e35b8b6f731c62bca389a6d1d125ce8cd4cf37a8c25417cfd49a4ce36369b",
+    "verse_coordinates": 117,
+    "text_segments": 384
+  },
+  {
+    "book": "Isaiah",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/isaiah.json",
+    "sha256": "3efd16bcbf492ebb2a9ebd3e7089c2bf8ff2369c1c8d6c2b519f5d9a8d9462d0",
+    "verse_coordinates": 1292,
+    "text_segments": 3462
+  },
+  {
+    "book": "Jeremiah",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/jeremiah.json",
+    "sha256": "7638586245a089fc37d74063b6b29285bc398d0755151197465711e37e5d3a6f",
+    "verse_coordinates": 1364,
+    "text_segments": 2981
+  },
+  {
+    "book": "Lamentations",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/lamentations.json",
+    "sha256": "2cf81ab41c4a84a405e6b104d7892c5057f70d9ff156ef5bf7aba2bee0ebee87",
+    "verse_coordinates": 154,
+    "text_segments": 546
+  },
+  {
+    "book": "Ezekiel",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/ezekiel.json",
+    "sha256": "ebd08af1f2914a9980f0523d11a440cdea47a2c835e9d6f32c9f8f2252a8acf1",
+    "verse_coordinates": 1273,
+    "text_segments": 1682
+  },
+  {
+    "book": "Daniel",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/daniel.json",
+    "sha256": "8a14b085f1688f3f549857ced9bf3de2a1b96ec24b5c47cd3760c91d4f5449d7",
+    "verse_coordinates": 357,
+    "text_segments": 406
+  },
+  {
+    "book": "Hosea",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/hosea.json",
+    "sha256": "661c0ea1e35181894047cb409547f42eea019553a18423926d9658f11212f960",
+    "verse_coordinates": 197,
+    "text_segments": 629
+  },
+  {
+    "book": "Joel",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/joel.json",
+    "sha256": "1e5494e9af8369f06b27e989fc60e30673bad4aec16e9ab26a9123ddc07d4119",
+    "verse_coordinates": 73,
+    "text_segments": 260
+  },
+  {
+    "book": "Amos",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/amos.json",
+    "sha256": "67299b1369de2c8d0594b7416fca48615c4c7bc69d3b8d26e12926d786890bde",
+    "verse_coordinates": 146,
+    "text_segments": 420
+  },
+  {
+    "book": "Obadiah",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/obadiah.json",
+    "sha256": "6bd94985566adaaea3f6f935e2d2debaee5061e3fc105900cf08cc7201b1a134",
+    "verse_coordinates": 21,
+    "text_segments": 21
+  },
+  {
+    "book": "Jonah",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/jonah.json",
+    "sha256": "346b63a5aae7943778f5a1a9eb8b36226ee810d46fe5539bb8e1944a62edd4d5",
+    "verse_coordinates": 48,
+    "text_segments": 66
+  },
+  {
+    "book": "Micah",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/micah.json",
+    "sha256": "65ca9b7bcd05dbc263d24b2a11892e9d7ecc1d28eb0f5dc9b75186cfea7f1e5b",
+    "verse_coordinates": 105,
+    "text_segments": 381
+  },
+  {
+    "book": "Nahum",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/nahum.json",
+    "sha256": "b77438a607b1f5d3c3866e0a8d2f4ec85c882799b221cc02f64d790cf3c95549",
+    "verse_coordinates": 47,
+    "text_segments": 47
+  },
+  {
+    "book": "Habakkuk",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/habakkuk.json",
+    "sha256": "5aed926615c30c8bd687f95b938c74a148b790f120ab84a756a7cf834e045cc3",
+    "verse_coordinates": 56,
+    "text_segments": 102
+  },
+  {
+    "book": "Zephaniah",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/zephaniah.json",
+    "sha256": "7416ff879e31a0595ce500e15a4e1ba18155e22e9e0caf53f7b88fe50e549d00",
+    "verse_coordinates": 53,
+    "text_segments": 53
+  },
+  {
+    "book": "Haggai",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/haggai.json",
+    "sha256": "8a77306f3a6b1a00d5873b1f5b9d2c553d8535e82dd9f01ce0502b12a53de13f",
+    "verse_coordinates": 38,
+    "text_segments": 40
+  },
+  {
+    "book": "Zechariah",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/zechariah.json",
+    "sha256": "989c95fc59d0f6358521aaacaf59de4829dbbdca84a7bacbce4bbe2100af1d7c",
+    "verse_coordinates": 211,
+    "text_segments": 325
+  },
+  {
+    "book": "Malachi",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/malachi.json",
+    "sha256": "2162d1895a11dfbcfe90a254331e266b2e1c2a1a424bcf21a30c91ad234865ff",
+    "verse_coordinates": 55,
+    "text_segments": 57
+  },
+  {
+    "book": "Matthew",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/matthew.json",
+    "sha256": "6b516d1e764922739693c066bec6f6d9ddc5f71044c0d56df6cd2fbfdc4cd5c7",
+    "verse_coordinates": 1071,
+    "text_segments": 1178
+  },
+  {
+    "book": "Mark",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/mark.json",
+    "sha256": "15f1cda63a5f4f4df78c835e8ccf2210bc3fe95c19ca4964494edf23972e8e9c",
+    "verse_coordinates": 678,
+    "text_segments": 716
+  },
+  {
+    "book": "Luke",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/luke.json",
+    "sha256": "694049096220388bfc7f953dc6d1f78b6d3596b15957ae176a5509429f00f169",
+    "verse_coordinates": 1151,
+    "text_segments": 1251
+  },
+  {
+    "book": "John",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/john.json",
+    "sha256": "0eb8b055bba9640143f1bd9ff47bbaf7d375eff17565add83e6e93348d44d7dc",
+    "verse_coordinates": 879,
+    "text_segments": 940
+  },
+  {
+    "book": "Acts",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/acts.json",
+    "sha256": "ea02ac9e548b70a5f56241511c621ba74156865d2924b8847162ec14d47331d3",
+    "verse_coordinates": 1007,
+    "text_segments": 1088
+  },
+  {
+    "book": "Romans",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/romans.json",
+    "sha256": "9fde61d5d1a6d23d55092a9d7d58b4f0af4f2dcc71da7ff8cebcec5b0ac62136",
+    "verse_coordinates": 434,
+    "text_segments": 492
+  },
+  {
+    "book": "1 Corinthians",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/1corinthians.json",
+    "sha256": "d21d1cf50adbbb831662dfba0254fd2e8e4c1ff5de7517f0d4e4de8a689d7599",
+    "verse_coordinates": 437,
+    "text_segments": 444
+  },
+  {
+    "book": "2 Corinthians",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/2corinthians.json",
+    "sha256": "30e87a11f7e7555453d54eb57830b501491fa6872cc985a48ebb94fba4c9076c",
+    "verse_coordinates": 257,
+    "text_segments": 268
+  },
+  {
+    "book": "Galatians",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/galatians.json",
+    "sha256": "73e3542f076043719ce6a580b383c485b75733c677f7e797f39e255811f96768",
+    "verse_coordinates": 149,
+    "text_segments": 152
+  },
+  {
+    "book": "Ephesians",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/ephesians.json",
+    "sha256": "52cb1e44fd607070dad0d560b7e2866200f9867dca695d64b76cc2b223559a1c",
+    "verse_coordinates": 155,
+    "text_segments": 158
+  },
+  {
+    "book": "Philippians",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/philippians.json",
+    "sha256": "396f16729a7ad991e454b8dbe02c74f9d41e5178b7ffec2ecd1a2996471e0633",
+    "verse_coordinates": 104,
+    "text_segments": 105
+  },
+  {
+    "book": "Colossians",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/colossians.json",
+    "sha256": "5331b673a82f25596c47877f4f04c4880eac5548a4b3b3623539b7d43174912c",
+    "verse_coordinates": 95,
+    "text_segments": 95
+  },
+  {
+    "book": "1 Thessalonians",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/1thessalonians.json",
+    "sha256": "b7492d5a6af82233abc167a40bea8addf123e5099959af7a3b37f56290f5e530",
+    "verse_coordinates": 89,
+    "text_segments": 90
+  },
+  {
+    "book": "2 Thessalonians",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/2thessalonians.json",
+    "sha256": "4db1af711c31f5b26d457b164b229cb08bffe804a1739d72b9368fbd658a69aa",
+    "verse_coordinates": 47,
+    "text_segments": 47
+  },
+  {
+    "book": "1 Timothy",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/1timothy.json",
+    "sha256": "38ac35c046692fc5aa1267659c40edda9aa9e2e9bf0f69db11f3b285b9768c20",
+    "verse_coordinates": 113,
+    "text_segments": 120
+  },
+  {
+    "book": "2 Timothy",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/2timothy.json",
+    "sha256": "c22a703b56302184f76a28ef5e2eb8dfcc01b443d701a8d99792c0946a95ff8c",
+    "verse_coordinates": 83,
+    "text_segments": 91
+  },
+  {
+    "book": "Titus",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/titus.json",
+    "sha256": "2f6e8b6e9af641618b312347f4d11fa2bde84d3d0e824cc6a46c74c66812232d",
+    "verse_coordinates": 46,
+    "text_segments": 46
+  },
+  {
+    "book": "Philemon",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/philemon.json",
+    "sha256": "aee827c72facccacf1d068798b7a36261ef7c1f960f5784b2008ae79f5edfae2",
+    "verse_coordinates": 25,
+    "text_segments": 25
+  },
+  {
+    "book": "Hebrews",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/hebrews.json",
+    "sha256": "be65180e3622efd809ac55e5b6687cfb705a91d85a4b3159b849cdef74f4fcc7",
+    "verse_coordinates": 303,
+    "text_segments": 377
+  },
+  {
+    "book": "James",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/james.json",
+    "sha256": "43457ba7b66f707a6e1fb2fb124a5d8c63e5a93a73c2c5d3aeb41ffe8f270419",
+    "verse_coordinates": 108,
+    "text_segments": 108
+  },
+  {
+    "book": "1 Peter",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/1peter.json",
+    "sha256": "f13af9e3f1234b8a302184e253c24ba7c79003d83f21bd9cd1c2c08d9be489ab",
+    "verse_coordinates": 105,
+    "text_segments": 123
+  },
+  {
+    "book": "2 Peter",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/2peter.json",
+    "sha256": "017a1adba509aeeb5bbcee0ff37f71d140872ffb9d6eb8e8f1cbc96fed56df87",
+    "verse_coordinates": 61,
+    "text_segments": 61
+  },
+  {
+    "book": "1 John",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/1john.json",
+    "sha256": "b44795a1ad4e041a00e09e4a6822df973533c7251bfd0ac24e6927a5f412d0b9",
+    "verse_coordinates": 105,
+    "text_segments": 108
+  },
+  {
+    "book": "2 John",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/2john.json",
+    "sha256": "0297a15def09740cefe76834085f331d37841fadcc777fcd5bda1cac33588ad9",
+    "verse_coordinates": 13,
+    "text_segments": 13
+  },
+  {
+    "book": "3 John",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/3john.json",
+    "sha256": "09fffb2bfc76f0c372efe7614a5969ed30a43c581ca810ee24002c87e8f5d367",
+    "verse_coordinates": 14,
+    "text_segments": 14
+  },
+  {
+    "book": "Jude",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/jude.json",
+    "sha256": "6fdee61025b9775700be73ab60e1febb6cb737f0ef043e0ceb3b753379d5613d",
+    "verse_coordinates": 25,
+    "text_segments": 25
+  },
+  {
+    "book": "Revelation",
+    "url": "https://raw.githubusercontent.com/TehShrike/world-english-bible/68669ba3be9719ae4d1135b19d9e0b6587b7c356/json/revelation.json",
+    "sha256": "2028247fa6821c650e237bba56b0e0a76fb9c6c36447194be3894892888c7543",
+    "verse_coordinates": 404,
+    "text_segments": 438
+  }
+]

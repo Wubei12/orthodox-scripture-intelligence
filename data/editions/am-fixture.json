@@ -1,0 +1,66 @@
+{
+  "id": "am-search-fixture",
+  "name": "Amharic synthetic test fixture — NOT Scripture",
+  "language": "am",
+  "versification": "fixture-only",
+  "source_url": "urn:osi:synthetic-fixture",
+  "license": "MIT (synthetic fixture only)",
+  "permission": "fixture",
+  "provenance": "Synthetic strings at test coordinates. Not a Bible translation.",
+  "verses": [
+    {
+      "book": "john",
+      "chapter": 3,
+      "verse": 16,
+      "text": "TEST FIXTURE ONLY — Love — ፍቅር። ሥላሴ ፍቅር"
+    },
+    {
+      "book": "genesis",
+      "chapter": 3,
+      "verse": 19,
+      "text": "TEST FIXTURE ONLY — Death — ሞት። ሥላሴ ፍቅር"
+    },
+    {
+      "book": "job",
+      "chapter": 1,
+      "verse": 1,
+      "text": "TEST FIXTURE ONLY — Suffering — መከራ። ሥላሴ ፍቅር"
+    },
+    {
+      "book": "mark",
+      "chapter": 9,
+      "verse": 24,
+      "text": "TEST FIXTURE ONLY — Doubt — ጥርጣሬ። ሥላሴ ፍቅር"
+    },
+    {
+      "book": "john",
+      "chapter": 1,
+      "verse": 1,
+      "text": "TEST FIXTURE ONLY — Incarnation — ምሥጢረ ሥጋዌ። ሥላሴ ፍቅር"
+    },
+    {
+      "book": "matthew",
+      "chapter": 3,
+      "verse": 16,
+      "text": "TEST FIXTURE ONLY — Holy Trinity — ምሥጢረ ሥላሴ። ሥላሴ ፍቅር"
+    },
+    {
+      "book": "john",
+      "chapter": 3,
+      "verse": 5,
+      "text": "TEST FIXTURE ONLY — Baptism — ምሥጢረ ጥምቀት። ሥላሴ ፍቅር"
+    },
+    {
+      "book": "matthew",
+      "chapter": 26,
+      "verse": 26,
+      "text": "TEST FIXTURE ONLY — Eucharist — ምሥጢረ ቁርባን። ሥላሴ ፍቅር"
+    },
+    {
+      "book": "john",
+      "chapter": 11,
+      "verse": 25,
+      "text": "TEST FIXTURE ONLY — Resurrection — ምሥጢረ ትንሣኤ። ሥላሴ ፍቅር"
+    }
+  ]
+}

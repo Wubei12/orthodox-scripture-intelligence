@@ -1,0 +1,792 @@
+{
+  "source_url": "https://www.ethiopianorthodox.org/english/canonical/books.html",
+  "source_sha256": "62beb0bd6409ecdf38334213c111ad941ba87c3cda4f68ec60e719f5d42f0ecc",
+  "status": "Church-published 46+35 enumeration; dataset mappings remain candidates, not theological validation",
+  "slots": [
+    {
+      "slot": "OT-01",
+      "testament": "OT",
+      "position": 1,
+      "title": "Genesis",
+      "candidate_book_ids": [
+        "genesis"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-02",
+      "testament": "OT",
+      "position": 2,
+      "title": "Exodus",
+      "candidate_book_ids": [
+        "exodus"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-03",
+      "testament": "OT",
+      "position": 3,
+      "title": "Leviticus",
+      "candidate_book_ids": [
+        "leviticus"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-04",
+      "testament": "OT",
+      "position": 4,
+      "title": "Numbers",
+      "candidate_book_ids": [
+        "numbers"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-05",
+      "testament": "OT",
+      "position": 5,
+      "title": "Deuteronomy",
+      "candidate_book_ids": [
+        "deuteronomy"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-06",
+      "testament": "OT",
+      "position": 6,
+      "title": "Joshua",
+      "candidate_book_ids": [
+        "joshua"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-07",
+      "testament": "OT",
+      "position": 7,
+      "title": "Judges",
+      "candidate_book_ids": [
+        "judges"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-08",
+      "testament": "OT",
+      "position": 8,
+      "title": "Ruth",
+      "candidate_book_ids": [
+        "ruth"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-09",
+      "testament": "OT",
+      "position": 9,
+      "title": "I and II Samuel",
+      "candidate_book_ids": [
+        "1-samuel",
+        "2-samuel"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-10",
+      "testament": "OT",
+      "position": 10,
+      "title": "I and II Kings",
+      "candidate_book_ids": [
+        "1-kings",
+        "2-kings"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-11",
+      "testament": "OT",
+      "position": 11,
+      "title": "I Chronicles",
+      "candidate_book_ids": [
+        "1-chronicles"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-12",
+      "testament": "OT",
+      "position": 12,
+      "title": "II Chronicles",
+      "candidate_book_ids": [
+        "2-chronicles"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-13",
+      "testament": "OT",
+      "position": 13,
+      "title": "Jublee",
+      "candidate_book_ids": [
+        "jubilees"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-14",
+      "testament": "OT",
+      "position": 14,
+      "title": "Enoch",
+      "candidate_book_ids": [
+        "enoch"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-15",
+      "testament": "OT",
+      "position": 15,
+      "title": "Ezra and Nehemia",
+      "candidate_book_ids": [
+        "ezra",
+        "nehemiah"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-16",
+      "testament": "OT",
+      "position": 16,
+      "title": "Ezra (2nd) and Ezra Sutuel",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "OT-17",
+      "testament": "OT",
+      "position": 17,
+      "title": "Tobit",
+      "candidate_book_ids": [
+        "tobit"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-18",
+      "testament": "OT",
+      "position": 18,
+      "title": "Judith",
+      "candidate_book_ids": [
+        "judith"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-19",
+      "testament": "OT",
+      "position": 19,
+      "title": "Esther",
+      "candidate_book_ids": [
+        "esther"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-20",
+      "testament": "OT",
+      "position": 20,
+      "title": "I Maccabees",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "OT-21",
+      "testament": "OT",
+      "position": 21,
+      "title": "II and III Maccabees",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "OT-22",
+      "testament": "OT",
+      "position": 22,
+      "title": "Job",
+      "candidate_book_ids": [
+        "job"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-23",
+      "testament": "OT",
+      "position": 23,
+      "title": "Psalms",
+      "candidate_book_ids": [
+        "psalms"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-24",
+      "testament": "OT",
+      "position": 24,
+      "title": "Proverbs",
+      "candidate_book_ids": [
+        "proverbs"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-25",
+      "testament": "OT",
+      "position": 25,
+      "title": "Tegsats (Reproof)",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "OT-26",
+      "testament": "OT",
+      "position": 26,
+      "title": "Metsihafe Tibeb (the books of wisdom)",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "OT-27",
+      "testament": "OT",
+      "position": 27,
+      "title": "Ecclesiastes",
+      "candidate_book_ids": [
+        "ecclesiastes"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-28",
+      "testament": "OT",
+      "position": 28,
+      "title": "The Song of Songs",
+      "candidate_book_ids": [
+        "song-of-songs"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-29",
+      "testament": "OT",
+      "position": 29,
+      "title": "Isaiah",
+      "candidate_book_ids": [
+        "isaiah"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-30",
+      "testament": "OT",
+      "position": 30,
+      "title": "Jeremiah",
+      "candidate_book_ids": [
+        "jeremiah"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-31",
+      "testament": "OT",
+      "position": 31,
+      "title": "Ezekiel",
+      "candidate_book_ids": [
+        "ezekiel"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-32",
+      "testament": "OT",
+      "position": 32,
+      "title": "Daniel",
+      "candidate_book_ids": [
+        "daniel"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-33",
+      "testament": "OT",
+      "position": 33,
+      "title": "Hosea",
+      "candidate_book_ids": [
+        "hosea"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-34",
+      "testament": "OT",
+      "position": 34,
+      "title": "Amos",
+      "candidate_book_ids": [
+        "amos"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-35",
+      "testament": "OT",
+      "position": 35,
+      "title": "Micah",
+      "candidate_book_ids": [
+        "micah"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-36",
+      "testament": "OT",
+      "position": 36,
+      "title": "Joel",
+      "candidate_book_ids": [
+        "joel"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-37",
+      "testament": "OT",
+      "position": 37,
+      "title": "Obadiah",
+      "candidate_book_ids": [
+        "obadiah"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-38",
+      "testament": "OT",
+      "position": 38,
+      "title": "Jonah",
+      "candidate_book_ids": [
+        "jonah"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-39",
+      "testament": "OT",
+      "position": 39,
+      "title": "Nahum",
+      "candidate_book_ids": [
+        "nahum"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-40",
+      "testament": "OT",
+      "position": 40,
+      "title": "Habakkuk",
+      "candidate_book_ids": [
+        "habakkuk"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-41",
+      "testament": "OT",
+      "position": 41,
+      "title": "Zephaniah",
+      "candidate_book_ids": [
+        "zephaniah"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-42",
+      "testament": "OT",
+      "position": 42,
+      "title": "Haggai",
+      "candidate_book_ids": [
+        "haggai"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-43",
+      "testament": "OT",
+      "position": 43,
+      "title": "Zechariah",
+      "candidate_book_ids": [
+        "zechariah"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-44",
+      "testament": "OT",
+      "position": 44,
+      "title": "Malachi",
+      "candidate_book_ids": [
+        "malachi"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-45",
+      "testament": "OT",
+      "position": 45,
+      "title": "Book of Joshua the son of Sirac",
+      "candidate_book_ids": [
+        "sirach"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "OT-46",
+      "testament": "OT",
+      "position": 46,
+      "title": "The Book of Josephas the Son of Bengorion",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "NT-01",
+      "testament": "NT",
+      "position": 1,
+      "title": "Matthew",
+      "candidate_book_ids": [
+        "matthew"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-02",
+      "testament": "NT",
+      "position": 2,
+      "title": "Mark",
+      "candidate_book_ids": [
+        "mark"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-03",
+      "testament": "NT",
+      "position": 3,
+      "title": "Luke",
+      "candidate_book_ids": [
+        "luke"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-04",
+      "testament": "NT",
+      "position": 4,
+      "title": "John",
+      "candidate_book_ids": [
+        "john"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-05",
+      "testament": "NT",
+      "position": 5,
+      "title": "The Acts",
+      "candidate_book_ids": [
+        "acts"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-06",
+      "testament": "NT",
+      "position": 6,
+      "title": "Romans",
+      "candidate_book_ids": [
+        "romans"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-07",
+      "testament": "NT",
+      "position": 7,
+      "title": "I Corinthians",
+      "candidate_book_ids": [
+        "1-corinthians"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-08",
+      "testament": "NT",
+      "position": 8,
+      "title": "II Corinthians",
+      "candidate_book_ids": [
+        "2-corinthians"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-09",
+      "testament": "NT",
+      "position": 9,
+      "title": "Galatians",
+      "candidate_book_ids": [
+        "galatians"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-10",
+      "testament": "NT",
+      "position": 10,
+      "title": "Ephesians",
+      "candidate_book_ids": [
+        "ephesians"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-11",
+      "testament": "NT",
+      "position": 11,
+      "title": "Philippians",
+      "candidate_book_ids": [
+        "philippians"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-12",
+      "testament": "NT",
+      "position": 12,
+      "title": "Colossians",
+      "candidate_book_ids": [
+        "colossians"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-13",
+      "testament": "NT",
+      "position": 13,
+      "title": "I Thessalonians",
+      "candidate_book_ids": [
+        "1-thessalonians"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-14",
+      "testament": "NT",
+      "position": 14,
+      "title": "II Thessalonians",
+      "candidate_book_ids": [
+        "2-thessalonians"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-15",
+      "testament": "NT",
+      "position": 15,
+      "title": "I Timothy",
+      "candidate_book_ids": [
+        "1-timothy"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-16",
+      "testament": "NT",
+      "position": 16,
+      "title": "II Timothy",
+      "candidate_book_ids": [
+        "2-timothy"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-17",
+      "testament": "NT",
+      "position": 17,
+      "title": "Titus",
+      "candidate_book_ids": [
+        "titus"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-18",
+      "testament": "NT",
+      "position": 18,
+      "title": "Philemon",
+      "candidate_book_ids": [
+        "philemon"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-19",
+      "testament": "NT",
+      "position": 19,
+      "title": "Hebrews",
+      "candidate_book_ids": [
+        "hebrews"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-20",
+      "testament": "NT",
+      "position": 20,
+      "title": "I Peter",
+      "candidate_book_ids": [
+        "1-peter"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-21",
+      "testament": "NT",
+      "position": 21,
+      "title": "II Peter",
+      "candidate_book_ids": [
+        "2-peter"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-22",
+      "testament": "NT",
+      "position": 22,
+      "title": "I John",
+      "candidate_book_ids": [
+        "1-john"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-23",
+      "testament": "NT",
+      "position": 23,
+      "title": "II John",
+      "candidate_book_ids": [
+        "2-john"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-24",
+      "testament": "NT",
+      "position": 24,
+      "title": "III John",
+      "candidate_book_ids": [
+        "3-john"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-25",
+      "testament": "NT",
+      "position": 25,
+      "title": "James",
+      "candidate_book_ids": [
+        "james"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-26",
+      "testament": "NT",
+      "position": 26,
+      "title": "Jude",
+      "candidate_book_ids": [
+        "jude"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-27",
+      "testament": "NT",
+      "position": 27,
+      "title": "Revelation",
+      "candidate_book_ids": [
+        "revelation"
+      ],
+      "mapping_status": "candidate correspondence; grouping and textual extent unverified"
+    },
+    {
+      "slot": "NT-28",
+      "testament": "NT",
+      "position": 28,
+      "title": "Sirate Tsion (the book of order)",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "NT-29",
+      "testament": "NT",
+      "position": 29,
+      "title": "Tizaz (the book of Herald)",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "NT-30",
+      "testament": "NT",
+      "position": 30,
+      "title": "Gitsew",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "NT-31",
+      "testament": "NT",
+      "position": 31,
+      "title": "Abtilis",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "NT-32",
+      "testament": "NT",
+      "position": 32,
+      "title": "The I book of Dominos",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "NT-33",
+      "testament": "NT",
+      "position": 33,
+      "title": "The II book of Dominos",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "NT-34",
+      "testament": "NT",
+      "position": 34,
+      "title": "The book of Clement",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    },
+    {
+      "slot": "NT-35",
+      "testament": "NT",
+      "position": 35,
+      "title": "Didascalia",
+      "candidate_book_ids": [],
+      "mapping_status": "mapping and source text required"
+    }
+  ]
+}

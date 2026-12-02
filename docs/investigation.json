@@ -1,0 +1,17 @@
+{
+  "investigated_on": "2026-12-02",
+  "eotc_tree_sha": "4e317847b9119a2ef583c69ceb0301c02af6e7ad",
+  "eotc_file_count": 731,
+  "eotc_license_files": [],
+  "eotc_john_chapters": 21,
+  "step_full_tvtms_download": "timeout; not imported",
+  "ebible_direct_bulk_download": "HTTP 403",
+  "openbible_topic_download": "HTTP 403",
+  "openbible_cross_reference_archive_sha256": "bae14b4b409c00551173115e44c0376611739849a74f3837517a7792ec7141d9",
+  "openbible_cross_reference_lines": 344799,
+  "web_mirror_revision": "68669ba3be9719ae4d1135b19d9e0b6587b7c356",
+  "web_verse_coordinates": 31103,
+  "web_source_fragments": 44628,
+  "web_books": 66,
+  "web_blank_verse_coordinates": 5
+}

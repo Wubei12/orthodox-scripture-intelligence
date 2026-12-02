@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+data/*.sqlite*
+data/raw/
+.env
+.env.*
+.streamlit/secrets.toml
+data/private-archive/
+
+data/models/
+data/private-semantic/

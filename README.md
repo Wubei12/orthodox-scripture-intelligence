@@ -94,3 +94,21 @@ python -m scripts.build_semantic
 ```
 
 The model is a pinned, SHA-256-verified `minishlab/potion-multilingual-128M` Model2Vec model. The index and model live under Git-ignored `data/private-semantic/` and `data/models/`. Setup is an explicit command; the app never downloads automatically. The build resumes a matching checkpoint; if imported sources change, move the old checkpoint aside and rebuild. Search refuses stale source snapshots. Meaning results retain each source's rights and review notices; model licensing does not change Scripture licensing.
+
+## Streamlit Community Cloud deployment
+
+Use Repository `Wubei12/orthodox-scripture-intelligence`, Branch `main`,
+Main file path `streamlit_app.py`, and Python **3.12** in Advanced settings.
+The root entry point executes `app.py` on every Streamlit rerun.
+Community Cloud installs the dependencies from the committed `uv.lock` and
+`pyproject.toml`; no additional requirements file or system packages are needed.
+The server address is supplied by the hosting environment.
+
+A fresh deployment initializes its database from the bundled editions. The
+public-domain English WEB and labeled synthetic Amharic fixtures are included.
+Private Amharic archives, semantic models and semantic indexes are excluded
+from Git and must be provisioned separately with appropriate source permissions.
+Meaning search is unavailable until its optional dependencies, model and index
+are installed; the bundled editions support Keyword, Phrase and Reference search.
+The 81-book canon remains a coverage target, not a claim of complete text coverage.
+Cloud-local database changes are ephemeral across rebuilds.

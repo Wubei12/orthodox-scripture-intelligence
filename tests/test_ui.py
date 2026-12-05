@@ -4,7 +4,7 @@ from streamlit.testing.v1 import AppTest
 
 def test_app_search_and_collection(tmp_path, monkeypatch):
     monkeypatch.setenv("OSI_DB", str(tmp_path / "ui.sqlite"))
-    app = AppTest.from_file(str(Path(__file__).resolve().parents[1] / "app.py"), default_timeout=120).run(
+    app = AppTest.from_file(str(Path(__file__).resolve().parents[1] / "streamlit_app.py"), default_timeout=120).run(
         timeout=120
     )
     assert not app.exception
